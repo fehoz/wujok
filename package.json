@@ -1,0 +1,5 @@
+{
+  "name": "wujok",
+  "version": "0.1.0",
+  "description": "wujok: compact cron utility for skew bound (typescript)"
+}
